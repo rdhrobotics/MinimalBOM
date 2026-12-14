@@ -1,0 +1,45 @@
+{
+    "$schema": "https://go.kicad.org/pcm/schemas/v1",
+    "name": "MinimalBOM",
+    "description": "RDH Robotics MinimalBOM — Export KiCad BOM to MS Excel (.xlsx) with Package and minimal Package Size.",
+    "description_full": "MinimalBOM by RDH Robotics (rdhrobotics.in) exports a clean Bill of Materials from an open KiCad PCB board or schematic into a formatted MS Excel (.xlsx) workbook (Title, Subtitle, Value, Package, Package Size, BOM, QUT.). Automatically converts verbose KiCad footprint names such as 'C_1206_3216Metric-Rectangle' into concise package sizes like '1206', '0805', 'SOT-23', 'SOIC-8', 'TO-252', 'DIN0411', and 'D5mm', with an interactive editable preview table and persistent size overrides.",
+    "identifier": "in.rdhrobotics.kicad.minimalbom",
+    "type": "plugin",
+    "author": {
+        "name": "rdhrobotics",
+        "contact": {
+            "web": "https://rdhrobotics.in"
+        }
+    },
+    "maintainer": {
+        "name": "RDH Robotics",
+        "contact": {
+            "web": "https://rdhrobotics.in"
+        }
+    },
+    "license": "MIT",
+    "resources": {
+        "homepage": "https://rdhrobotics.in",
+        "repository": "https://github.com/rdhrobotics/MinimalBOM",
+        "issues": "https://github.com/rdhrobotics/MinimalBOM/issues"
+    },
+    "tags": [
+        "bom",
+        "excel",
+        "xlsx",
+        "manufacturing"
+    ],
+    "versions": [
+        {
+            "version": "1.0.0",
+            "status": "stable",
+            "kicad_version": "7.0",
+            "platforms": [
+                "windows",
+                "macos",
+                "linux"
+            ],
+            "runtime": "swig"
+        }
+    ]
+}
